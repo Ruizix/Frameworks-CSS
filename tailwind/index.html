@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Formulario Tailwind</title>
+
+<link rel="icon" href="../favicon/favicon.ico">
+
+<link rel="stylesheet" href="../assets/css/styles.css">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body class="bg-gray-100 flex flex-col min-h-screen">
+
+
+<nav class="bg-gray-900 text-white p-4">
+
+<div class="container mx-auto flex justify-between">
+
+<a href="../index.html" class="font-bold">
+<i class="fa-solid fa-house"></i> Inicio
+</a>
+
+<a href="../bootstrap/index.html" class="bg-blue-600 px-3 py-1 rounded">
+Ir a Bootstrap
+</a>
+
+</div>
+
+</nav>
+
+
+<div class="flex-grow flex items-center justify-center p-6">
+
+<div class="bg-white shadow-lg rounded-lg p-6 w-full max-w-lg">
+
+<h2 class="text-2xl font-bold text-center mb-6">
+
+<i class="fa-solid fa-envelope"></i>
+Formulario de contacto
+
+</h2>
+
+
+<form class="space-y-4">
+
+
+<div>
+
+<label class="block mb-1">Nombre</label>
+
+<input type="text" required
+class="w-full border rounded p-2 focus:ring focus:ring-blue-300">
+
+</div>
+
+
+<div>
+
+<label class="block mb-1">Correo electrónico</label>
+
+<input type="email" required
+class="w-full border rounded p-2 focus:ring focus:ring-blue-300">
+
+</div>
+
+
+<div>
+
+<label class="block mb-1">Teléfono</label>
+
+<input type="tel" required
+class="w-full border rounded p-2 focus:ring focus:ring-blue-300">
+
+</div>
+
+
+<div>
+
+<label class="block mb-1">Ciudad</label>
+
+<input type="text"
+class="w-full border rounded p-2 focus:ring focus:ring-blue-300">
+
+</div>
+
+
+<div>
+
+<label class="block mb-1">Mensaje</label>
+
+<textarea rows="4" required
+class="w-full border rounded p-2 focus:ring focus:ring-blue-300"></textarea>
+
+</div>
+
+
+<button class="w-full bg-blue-600 text-white p-2 rounded hover:bg-blue-700">
+
+<i class="fa-solid fa-paper-plane"></i>
+Enviar
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<footer class="bg-gray-900 text-white text-center p-3">
+
+Desarrollado por Hector Ruiz Trejo
+
+</footer>
+
+</body>
+
+</html>
